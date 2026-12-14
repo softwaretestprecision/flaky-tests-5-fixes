@@ -36,12 +36,12 @@ mvn test -Dheadless=false             # watch the browser
 - [ ] Wait for the *result* of an action (enabled, message shown, request finished)
 - [ ] Implicit wait = 0 in Selenium when you use explicit waits
 
-Full frameworks with these patterns built in: https://swtestprecision.gumroad.com
+Full frameworks with these patterns built in: https://softwaretestprecision.com/templates
 
 ---
 
 ## Software Test Precision
 - 📺 YouTube: https://www.youtube.com/@softwaretestprecision
-- 🧰 Templates & starter frameworks: https://swtestprecision.gumroad.com
+- 🧰 Templates & starter frameworks: https://softwaretestprecision.com/templates
 
 License: MIT (see `LICENSE`).
